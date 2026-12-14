@@ -7,7 +7,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 REFERENCE_ROOT = Path(os.environ.get("EARTHSIM_REFERENCE_ROOT") or ROOT).resolve()
-EVIDENCE_ROOT = Path(os.environ.get("EARTHSIM_EVIDENCE_ROOT") or REFERENCE_ROOT).resolve()
+DOCS_ROOT = ROOT / 'design-docs'
+DEFAULT_EVIDENCE_ROOT = DOCS_ROOT if (DOCS_ROOT / '.research').is_dir() else REFERENCE_ROOT
+EVIDENCE_ROOT = Path(os.environ.get('EARTHSIM_EVIDENCE_ROOT') or DEFAULT_EVIDENCE_ROOT).resolve()
 
 
 def require(test, message):

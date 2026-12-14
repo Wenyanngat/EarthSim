@@ -32,12 +32,11 @@ Earth Simulator uses NW.js and JavaScript and loads through the shipped index.ht
 
 ```powershell
 $env:EARTHSIM_REFERENCE_ROOT = '<папка эталонной установки>'
-$env:EARTHSIM_EVIDENCE_ROOT = '<папка, содержащая .research>'
 python design-docs/tools/validate_catalog.py
 python design-docs/tools/validate_feature_scope.py
 ```
 
-Эталонная установка содержит `EarthSimulator/`. Вторая переменная нужна, если архив проверок `.research/` хранится отдельно от установки. Относительные пути к этим файлам указаны от корней соответствующих папок.
+Эталонная установка содержит `EarthSimulator/`. Локальный архив `design-docs/.research/` хранит отчёты проверок, пакеты доказательств и тестовые копии. Git игнорирует этот архив. Каталог `design-docs/research/` содержит публикуемые отчёты. Если архив `.research/` лежит в другом месте, задайте `EARTHSIM_EVIDENCE_ROOT` как путь к его родительской папке.
 
 Описание разделов и ссылки на документы находятся в [указателе](GAME_DESIGN.md).
 
