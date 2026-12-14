@@ -215,6 +215,8 @@ The map-size follow-up covers the [220×220 room handshake](topics/network/rooms
 
 Six features traced across 36 source ranges. Fifty isolated checks passed. Extracted data formats, code boot/patching, ModAPI, world sanitation, heightmaps, editor drafts and Workshop lifecycle. Status: `static_traced_runtime_pending`; `runtime_verified=false`. [Modding](topics/modding/data-code-editor.md) · [Evidence](research/extraction-modding.json) [SRC-243–249]
 
+The standalone Voluntas: Landmark Battles 1.4.0 mod adds a duel lobby and playable solo landmark battles. Its duel map preview requires Earth Simulator 2.2.4. [Voluntas mod repository](https://github.com/Wenyanngat/EarthSim_mod)
+
 ## WP-CUSTOMIZATION. Names, geography and flags
 
 Three features traced across 20 source ranges; 53 isolated checks passed. Extracted seven rename targets, flag validation/editor behavior, player and cultural geography, persistence and editor-role command dispatch. Status: `static_traced_runtime_pending`; `runtime_verified=false`. [Customization](topics/interface/customization.md) · [Evidence](research/extraction-customization.json) [SRC-250–255]

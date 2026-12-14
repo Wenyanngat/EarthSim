@@ -1,8 +1,10 @@
 # Voluntas Devina
 
+This guide covers the earlier pack in this checkout for Earth Simulator 2.2.1. For Voluntas: Landmark Battles 1.4.0 and Earth Simulator 2.2.4, use the [Voluntas mod repository](https://github.com/Wenyanngat/EarthSim_mod).
+
 ## Install
 
-The current update targets Earth Simulator 2.2.1, Steam build 26741176. Copy the `voluntas-devina` folder to the game's `mods` folder, enable it in Workshop and restart the game. Use the same mod files on both LAN computers. The pack includes its HUD and avatars.
+This pack targets Steam build 26741176. Copy the `voluntas-devina` folder to the game's `mods` folder, enable it in Workshop and restart the game. Use the same mod files on both LAN computers. The pack includes its HUD and avatars.
 
 ## Start a match
 
