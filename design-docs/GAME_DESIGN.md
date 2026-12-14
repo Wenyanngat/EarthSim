@@ -215,7 +215,7 @@ The map-size follow-up covers the [220×220 room handshake](topics/network/rooms
 
 Six features traced across 36 source ranges. Fifty isolated checks passed. Extracted data formats, code boot/patching, ModAPI, world sanitation, heightmaps, editor drafts and Workshop lifecycle. Status: `static_traced_runtime_pending`; `runtime_verified=false`. [Modding](topics/modding/data-code-editor.md) · [Evidence](research/extraction-modding.json) [SRC-243–249]
 
-The standalone Voluntas: Landmark Battles 1.4.0 mod adds a duel lobby and playable solo landmark battles. Its duel map preview requires Earth Simulator 2.2.4. [Voluntas mod repository](https://github.com/Wenyanngat/EarthSim_mod)
+The standalone Voluntas: Landmark Battles 1.4.0 mod adds a duel lobby and playable solo landmark battles. Its duel map preview requires Earth Simulator 2.2.4. [Voluntas: Landmark Battles guide](topics/modding/voluntas-landmark-battles.md)
 
 ## WP-CUSTOMIZATION. Names, geography and flags
 

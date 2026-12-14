@@ -1,6 +1,6 @@
 # Voluntas Devina
 
-This guide covers the earlier pack in this checkout for Earth Simulator 2.2.1. For Voluntas: Landmark Battles 1.4.0 and Earth Simulator 2.2.4, use the [Voluntas mod repository](https://github.com/Wenyanngat/EarthSim_mod).
+This guide covers the earlier pack in this checkout for Earth Simulator 2.2.1. For Voluntas: Landmark Battles 1.4.0 and Earth Simulator 2.2.4, use the [Voluntas: Landmark Battles guide](../../design-docs/topics/modding/voluntas-landmark-battles.md).
 
 ## Install
 

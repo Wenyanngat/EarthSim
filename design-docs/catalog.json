@@ -5741,6 +5741,20 @@
       "image_paths": []
     },
     {
+      "id": "DOC-VOLUNTAS-LANDMARK-BATTLES",
+      "title": "Voluntas: Landmark Battles",
+      "path": "design-docs/topics/modding/voluntas-landmark-battles.md",
+      "kind": "topic",
+      "category": "menu",
+      "documentation_status": "reference",
+      "legacy_sections": [],
+      "source_ids": [],
+      "feature_ids": [
+        "FEAT-CODE-MODS"
+      ],
+      "image_paths": []
+    },
+    {
       "id": "DOC-MODDING-DATA",
       "title": "Modding extraction evidence",
       "path": "design-docs/research/extraction-modding.json",
@@ -10695,7 +10709,8 @@
         "DOC-FEATURE-INVENTORY",
         "DOC-MODS",
         "DOC-MODDING",
-        "DOC-MODDING-DATA"
+        "DOC-MODDING-DATA",
+        "DOC-VOLUNTAS-LANDMARK-BATTLES"
       ],
       "documentation_status": "detailed",
       "research_status": "partial",
